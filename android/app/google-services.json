@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "591992071300",
+    "project_id": "appdo-923d8",
+    "storage_bucket": "appdo-923d8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:591992071300:android:02898a1fe45b66e9c74ed1",
+        "android_client_info": {
+          "package_name": "com.example.doan2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxcwRLfQvjSyptz9xP7CaLVclnvvWmwGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
